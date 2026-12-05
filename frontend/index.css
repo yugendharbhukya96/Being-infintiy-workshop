@@ -1,0 +1,23 @@
+#card
+{
+    border-style:solid;
+    width:350px;
+    text-align:center;
+    border-radius:40px;
+    margin-left:auto;
+    margin-right:auto;
+}
+#card img
+{
+    width:350px;
+    border-radius:40px;
+}
+#navbar a 
+{
+    text-decoration:none;
+    color:white;
+    padding:10px 20px;
+    margin:5px;
+    background-color:#2100b3;
+    border-radius:5px;
+}
